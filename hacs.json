@@ -1,0 +1,8 @@
+{
+  "name": "Enedis Linky (Custom)",
+  "country": "FR",
+  "domains": ["sensor"],
+  "homeassistant": "2024.6.0",
+  "iot_class": "cloud_polling",
+  "render_readme": true
+}

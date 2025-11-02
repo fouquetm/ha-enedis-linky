@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurer Enedis Linky",
+        "description": "Saisissez votre PDL (usage_point_id) puis autorisez l'accès via Enedis.",
+        "data": {
+          "usage_point_id": "Point de livraison (PDL)"
+        }
+      }
+    }
+  }
+}

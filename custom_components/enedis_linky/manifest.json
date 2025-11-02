@@ -1,0 +1,19 @@
+{
+  "domain": "enedis_linky",
+  "name": "Enedis Linky (Custom)",
+  "version": "1.0.0",
+  "documentation": "https://github.com/tonpseudo/ha-enedis-linky",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": ["@tonpseudo"],
+  "config_flow": true,
+  "iot_class": "cloud_polling",
+  "integration_type": "hub",
+  "homeassistant": "2024.6.0",
+  "oauth2": {
+    "authorization_url": "https://mon-compte-particulier.enedis.fr/dataconnect/v1/oauth2/authorize",
+    "token_url": "https://gw.hml.api.enedis.fr/v1/oauth2/token",
+    "client_id": "YOUR_CLIENT_ID",
+    "client_secret": "YOUR_CLIENT_SECRET"
+  }
+}
